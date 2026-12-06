@@ -3,7 +3,7 @@ import requests
 
 app = Flask(__name__)
 
-TELEGRAM_TOKEN = "8746800192:AAFvVoTte-9hXipJavPnpI3nCAM2bsqaPiE"
+TELEGRAM_TOKEN = "8746800192:AAEYrSjDZni9QhsCpN_mh6F1ztigyv1SHcg"
 GEMINI_API_KEY = "AQ.Ab8RN6L-MseJmNRPCojeruDlt7qi5S6cHoqVM_EGO8LGmmyrng"  # کلید جمنای خودت رو اینجا بذار
 
 @app.route('/', methods=['GET'])
